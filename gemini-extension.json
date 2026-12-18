@@ -1,0 +1,10 @@
+{
+  "name": "gurza",
+  "version": "1.0.0",
+  "description": "Global procurement intelligence for AI agents. Search official public tenders and contract awards.",
+  "mcpServers": {
+    "gurza": {
+      "httpUrl": "https://gurza.kz/mcp"
+    }
+  }
+}
